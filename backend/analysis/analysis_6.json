@@ -1,0 +1,139 @@
+{
+    "success": true,
+    "dataset": "sample_-_superstore.xls",
+    "pipeline_status": "Completed",
+    "eda": {
+        "success": true,
+        "dataset": "sample_-_superstore.xls",
+        "rows": 10194,
+        "columns": 21,
+        "data_quality": {
+            "score": 100.0,
+            "completeness": 100.0,
+            "missing_values": 0,
+            "duplicate_rows": 0
+        },
+        "executive_summary": {
+            "total_sales": 2326534.35,
+            "average_sales": 228.23,
+            "largest_sale": 22638.48,
+            "total_profit": 292296.81,
+            "profit_margin": 12.56,
+            "best_region": "West",
+            "worst_region": "South",
+            "best_category": "Technology",
+            "worst_category": "Furniture",
+            "top_customer": "Sean Miller"
+        },
+        "business_insights": [
+            "West contributes 31.8% of total sales.",
+            "Technology is the most profitable category.",
+            "Furniture is the least profitable category.",
+            "Higher discounts appear to reduce profitability."
+        ],
+        "recommended_visualizations": [
+            "Sales by Region",
+            "Profit by Category",
+            "Monthly Sales Trend",
+            "Discount vs Profit Scatter",
+            "Top 10 Customers"
+        ],
+        "numeric_summary": {
+            "Row ID": {
+                "count": 10194.0,
+                "mean": 5097.5,
+                "std": 2942.9,
+                "min": 1.0,
+                "25%": 2549.25,
+                "50%": 5097.5,
+                "75%": 7645.75,
+                "max": 10194.0
+            },
+            "Sales": {
+                "count": 10194.0,
+                "mean": 228.23,
+                "std": 619.91,
+                "min": 0.44,
+                "25%": 17.22,
+                "50%": 53.91,
+                "75%": 209.5,
+                "max": 22638.48
+            },
+            "Quantity": {
+                "count": 10194.0,
+                "mean": 3.79,
+                "std": 2.23,
+                "min": 1.0,
+                "25%": 2.0,
+                "50%": 3.0,
+                "75%": 5.0,
+                "max": 14.0
+            },
+            "Discount": {
+                "count": 10194.0,
+                "mean": 0.16,
+                "std": 0.21,
+                "min": 0.0,
+                "25%": 0.0,
+                "50%": 0.2,
+                "75%": 0.2,
+                "max": 0.8
+            },
+            "Profit": {
+                "count": 10194.0,
+                "mean": 28.67,
+                "std": 232.47,
+                "min": -6599.98,
+                "25%": 1.76,
+                "50%": 8.69,
+                "75%": 29.3,
+                "max": 8399.98
+            }
+        },
+        "correlation_matrix": {
+            "Row ID": {
+                "Row ID": 1.0,
+                "Sales": -0.01,
+                "Quantity": 0.0,
+                "Discount": -0.0,
+                "Profit": 0.0
+            },
+            "Sales": {
+                "Row ID": -0.01,
+                "Sales": 1.0,
+                "Quantity": 0.2,
+                "Discount": -0.03,
+                "Profit": 0.48
+            },
+            "Quantity": {
+                "Row ID": 0.0,
+                "Sales": 0.2,
+                "Quantity": 1.0,
+                "Discount": 0.01,
+                "Profit": 0.07
+            },
+            "Discount": {
+                "Row ID": -0.0,
+                "Sales": -0.03,
+                "Quantity": 0.01,
+                "Discount": 1.0,
+                "Profit": -0.22
+            },
+            "Profit": {
+                "Row ID": 0.0,
+                "Sales": 0.48,
+                "Quantity": 0.07,
+                "Discount": -0.22,
+                "Profit": 1.0
+            }
+        }
+    },
+    "machine_learning": {
+        "success": true,
+        "dataset": "sample_-_superstore.xls",
+        "model_saved": "models\\sales_model_6.pkl",
+        "r2_score": -0.1611,
+        "mae": 299.2,
+        "rmse": 778.55
+    }
+}

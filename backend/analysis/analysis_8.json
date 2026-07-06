@@ -1,0 +1,217 @@
+{
+    "success": true,
+    "dataset": "Data Set- Inc5000 Company List_2014.csv",
+    "pipeline_status": "Completed",
+    "eda": {
+        "success": true,
+        "dataset": "Data Set- Inc5000 Company List_2014.csv",
+        "rows": 5000,
+        "columns": 19,
+        "data_quality": {
+            "score": 94.68,
+            "completeness": 94.68,
+            "missing_values": 5058,
+            "duplicate_rows": 0
+        },
+        "executive_summary": {},
+        "business_insights": [],
+        "recommended_visualizations": [],
+        "numeric_summary": {
+            "_input": {
+                "count": 0.0,
+                "mean": NaN,
+                "std": NaN,
+                "min": NaN,
+                "25%": NaN,
+                "50%": NaN,
+                "75%": NaN,
+                "max": NaN
+            },
+            "_num": {
+                "count": 5000.0,
+                "mean": 2500.5,
+                "std": 1443.52,
+                "min": 1.0,
+                "25%": 1250.75,
+                "50%": 2500.5,
+                "75%": 3750.25,
+                "max": 5000.0
+            },
+            "_resultNumber": {
+                "count": 5000.0,
+                "mean": 2500.5,
+                "std": 1443.52,
+                "min": 1.0,
+                "25%": 1250.75,
+                "50%": 2500.5,
+                "75%": 3750.25,
+                "max": 5000.0
+            },
+            "id": {
+                "count": 5000.0,
+                "mean": 20036.58,
+                "std": 8041.04,
+                "min": 4.0,
+                "25%": 19575.25,
+                "50%": 23291.5,
+                "75%": 25370.25,
+                "max": 26620.0
+            },
+            "rank": {
+                "count": 5000.0,
+                "mean": 2500.5,
+                "std": 1443.52,
+                "min": 1.0,
+                "25%": 1250.75,
+                "50%": 2500.5,
+                "75%": 3750.25,
+                "max": 5000.0
+            },
+            "workers": {
+                "count": 5000.0,
+                "mean": 208.97,
+                "std": 1074.6,
+                "min": 0.0,
+                "25%": 24.0,
+                "50%": 50.0,
+                "75%": 125.0,
+                "max": 34219.0
+            },
+            "growth": {
+                "count": 5000.0,
+                "mean": 516.44,
+                "std": 2786.06,
+                "min": 42.45,
+                "25%": 84.21,
+                "50%": 151.72,
+                "75%": 347.65,
+                "max": 158956.91
+            },
+            "revenue": {
+                "count": 5000.0,
+                "mean": 43058182.36,
+                "std": 181855882.83,
+                "min": 1953000.0,
+                "25%": 4876790.75,
+                "50%": 10722077.0,
+                "75%": 26952131.25,
+                "max": 5528202691.0
+            },
+            "yrs_on_list": {
+                "count": 5000.0,
+                "mean": 2.74,
+                "std": 2.0,
+                "min": 1.0,
+                "25%": 1.0,
+                "50%": 2.0,
+                "75%": 4.0,
+                "max": 12.0
+            }
+        },
+        "correlation_matrix": {
+            "_input": {
+                "_input": NaN,
+                "_num": NaN,
+                "_resultNumber": NaN,
+                "id": NaN,
+                "rank": NaN,
+                "workers": NaN,
+                "growth": NaN,
+                "revenue": NaN,
+                "yrs_on_list": NaN
+            },
+            "_num": {
+                "_input": NaN,
+                "_num": 1.0,
+                "_resultNumber": 1.0,
+                "id": -0.35,
+                "rank": 1.0,
+                "workers": 0.07,
+                "growth": -0.23,
+                "revenue": 0.07,
+                "yrs_on_list": 0.38
+            },
+            "_resultNumber": {
+                "_input": NaN,
+                "_num": 1.0,
+                "_resultNumber": 1.0,
+                "id": -0.35,
+                "rank": 1.0,
+                "workers": 0.07,
+                "growth": -0.23,
+                "revenue": 0.07,
+                "yrs_on_list": 0.38
+            },
+            "id": {
+                "_input": NaN,
+                "_num": -0.35,
+                "_resultNumber": -0.35,
+                "id": 1.0,
+                "rank": -0.35,
+                "workers": -0.09,
+                "growth": 0.08,
+                "revenue": -0.11,
+                "yrs_on_list": -0.84
+            },
+            "rank": {
+                "_input": NaN,
+                "_num": 1.0,
+                "_resultNumber": 1.0,
+                "id": -0.35,
+                "rank": 1.0,
+                "workers": 0.07,
+                "growth": -0.23,
+                "revenue": 0.07,
+                "yrs_on_list": 0.38
+            },
+            "workers": {
+                "_input": NaN,
+                "_num": 0.07,
+                "_resultNumber": 0.07,
+                "id": -0.09,
+                "rank": 0.07,
+                "workers": 1.0,
+                "growth": -0.01,
+                "revenue": 0.27,
+                "yrs_on_list": 0.11
+            },
+            "growth": {
+                "_input": NaN,
+                "_num": -0.23,
+                "_resultNumber": -0.23,
+                "id": 0.08,
+                "rank": -0.23,
+                "workers": -0.01,
+                "growth": 1.0,
+                "revenue": 0.0,
+                "yrs_on_list": -0.1
+            },
+            "revenue": {
+                "_input": NaN,
+                "_num": 0.07,
+                "_resultNumber": 0.07,
+                "id": -0.11,
+                "rank": 0.07,
+                "workers": 0.27,
+                "growth": 0.0,
+                "revenue": 1.0,
+                "yrs_on_list": 0.15
+            },
+            "yrs_on_list": {
+                "_input": NaN,
+                "_num": 0.38,
+                "_resultNumber": 0.38,
+                "id": -0.84,
+                "rank": 0.38,
+                "workers": 0.11,
+                "growth": -0.1,
+                "revenue": 0.15,
+                "yrs_on_list": 1.0
+            }
+        }
+    },
+    "machine_learning": {
+        "success": false,
+        "message": "Missing required column: Order Date"
+    }
+}
